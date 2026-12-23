@@ -34,6 +34,43 @@ languages: Portuguese, English (B1)
 
 ---
 
+<h2 align="center">Projetos em Destaque</h2>
+
+<p align="center">
+  <a href="https://github.com/EduardoNstm/Concrete-Solve-Language-">
+    <img width="48%" align="center" alt="ConcreteSolve Language" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=EduardoNstm&repo=Concrete-Solve-Language-&bg_color=100B19&title_color=BF95F9&text_color=F7F7F7&icon_color=A855F7&border_color=502B75&description_lines_count=2"/>
+  </a>
+  <a href="https://github.com/EduardoNstm/Strangler-Pattern-No-Paperless">
+    <img width="48%" align="center" alt="Strangler Pattern" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=EduardoNstm&repo=Strangler-Pattern-No-Paperless&bg_color=100B19&title_color=BF95F9&text_color=F7F7F7&icon_color=A855F7&border_color=502B75&description_lines_count=2"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EduardoNstm/Sistema-de-Monitoramento">
+    <img width="48%" align="center" alt="Sistema de Monitoramento" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=EduardoNstm&repo=Sistema-de-Monitoramento&bg_color=100B19&title_color=BF95F9&text_color=F7F7F7&icon_color=A855F7&border_color=502B75&description_lines_count=2"/>
+  </a>
+  <a href="https://github.com/EduardoNstm/refatora-o-ecommerce-CI-CD">
+    <img width="48%" align="center" alt="Qatu Marketplace" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=EduardoNstm&repo=refatora-o-ecommerce-CI-CD&bg_color=100B19&title_color=BF95F9&text_color=F7F7F7&icon_color=A855F7&border_color=502B75&description_lines_count=2"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EduardoNstm/PixPro-Project">
+    <img width="48%" align="center" alt="PixPro Project" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=EduardoNstm&repo=PixPro-Project&bg_color=100B19&title_color=BF95F9&text_color=F7F7F7&icon_color=A855F7&border_color=502B75&description_lines_count=2"/>
+  </a>
+  <a href="https://github.com/EduardoNstm/Treinamento-para-webassemby">
+    <img width="48%" align="center" alt="WebAssembly" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=EduardoNstm&repo=Treinamento-para-webassemby&bg_color=100B19&title_color=BF95F9&text_color=F7F7F7&icon_color=A855F7&border_color=502B75&description_lines_count=2"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/EduardoNstm?tab=repositories">
+    <img src="https://img.shields.io/badge/Ver%20todos%20os%20repositórios-502B75?style=for-the-badge&logo=github&logoColor=F7F7F7"/>
+  </a>
+</p>
+
+---
+
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
@@ -123,6 +160,4 @@ languages: Portuguese, English (B1)
 `Relatórios Técnicos`, `Planejamento`, `Controle de Qualidade`, `Gestão Operacional`. \
 <br clear="left"/>
 
----
 
-<h2 align="center">Repositórios</h2>
