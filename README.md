@@ -18,7 +18,11 @@
 
 <h2 align="center">About me</h2>
 
-Sou graduado em Análise e Desenvolvimento de Sistemas e estudante de Engenharia de Software na Jala University. Tenho interesse em desenvolvimento de software, arquitetura de sistemas, análise de dados, inteligência artificial e automação.
+Estudante de Engenharia de Software e desenvolvedor Full Stack, com sólida base em desenvolvimento back-end, lógica de programação, bancos de dados e arquitetura de software.
+
+Possuo experiência em projetos acadêmicos e colaborativos envolvendo integração de sistemas, sistemas distribuídos e inteligência artificial, aplicando boas práticas de desenvolvimento e engenharia de software.
+
+Tenho interesse no desenvolvimento de soluções corporativas, arquitetura de sistemas e novas tecnologias, buscando também ampliar meus conhecimentos no ecossistema SAP e na linguagem ABAP.
 
 ```yaml
 name: Eduardo Nascimento do Monte
