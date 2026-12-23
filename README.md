@@ -78,7 +78,7 @@ languages: Portuguese, English (B1)
 `Engenharia de Software`, `Arquitetura`, `Inteligência Artificial`, `Sistemas Distribuídos`. \
 <br clear="left"/>
 
-<img align="left" width="64px" alt="UNINASSAU" src="https://logo.uninassau.edu.br/img/png/uninassau_share.png"/>
+<img align="left" width="64px" alt="UNINASSAU" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBFlhpDfJio1k-FH5Low9F5geMLiMZhFkncB0-6e8rKw&s=10"/>
 
 **Análise e Desenvolvimento de Sistemas** \
 [**UNINASSAU**](https://www.uninassau.edu.br/) • Graduação | 2023 – 2026 \
@@ -96,7 +96,7 @@ languages: Portuguese, English (B1)
 
 <h2 align="center">Experiência Profissional</h2>
 
-<img align="left" width="64px" alt="Instituto Dracma" src="https://img.shields.io/badge/DRACMA-502B75?style=for-the-badge"/>
+<img align="left" width="64px" alt="Instituto Dracma do Brasil" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw53d95Rj92rXWfTh5kytVVRwZQfYM26oAwQVcLU_tWkXQ-VP2GaaKQqQ&s=10"/>
 
 **Educador / Instrutor em Projeto Social (2026 – Atual)** \
 **Instituto Dracma do Brasil** • Educação \
@@ -110,7 +110,7 @@ languages: Portuguese, English (B1)
 `Full Stack`, `APIs`, `Integração de Sistemas`, `Arquitetura de Software`, `CI/CD`. \
 <br clear="left"/>
 
-<img align="left" width="64px" alt="Multtecnica Engenharia" src="https://fls-9f17169f-82af-4fb3-b78c-2d026cbbc002.laravel.cloud/cache/images/a2c0cd1e740a1b40d38948c6f4cb2a6f5b4b16f39c4daa6a4cf2cb06a6a2231e.png"/>
+<img align="left" width="64px" alt="Multtecnica Engenharia" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw53d95Rj92rXWfTh5kytVVRwZQfYM26oAwQVcLU_tWkXQ-VP2GaaKQqQ&s=10"/>
 
 **Estagiário / Auxiliar de Engenharia Civil (2022 – 2023)** \
 **Multtecnica Engenharia LTDA / Residencial Candeias** • Engenharia \
