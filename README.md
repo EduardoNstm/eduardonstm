@@ -18,11 +18,9 @@
 
 <h2 align="center">About me</h2>
 
-Estudante de Engenharia de Software e desenvolvedor Full Stack, com sólida base em desenvolvimento back-end, lógica de programação, bancos de dados e arquitetura de software.
+Estudante de Engenharia de Software e desenvolvedor Full Stack, com conhecimentos em back-end, bancos de dados, arquitetura de software e integração de sistemas.
 
-Possuo experiência em projetos acadêmicos e colaborativos envolvendo integração de sistemas, sistemas distribuídos e inteligência artificial, aplicando boas práticas de desenvolvimento e engenharia de software.
-
-Tenho interesse no desenvolvimento de soluções corporativas, arquitetura de sistemas e novas tecnologias, buscando também ampliar meus conhecimentos no ecossistema SAP e na linguagem ABAP.
+Interesso-me por soluções corporativas, automação e inteligência artificial, buscando ampliar meus conhecimentos em SAP e ABAP.
 
 ```yaml
 name: Eduardo Nascimento do Monte
