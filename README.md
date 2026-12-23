@@ -34,15 +34,17 @@ languages: Portuguese, English (B1)
 
 <p align="center">
   <a href="https://github.com/EduardoNstm">
-    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api?username=EduardoNstm&show_icons=true&rank_icon=github&hide_border=false&bg_color=100B19&title_color=BF95F9&text_color=F7F7F7&icon_color=A855F7&border_color=502B75"/>
+    <img width="48%" align="center" src="https://github-readme-stats-fast.vercel.app/api?username=EduardoNstm&show_icons=true&rank_icon=github&card_width=470&line_height=24&hide_border=false&bg_color=100B19&title_color=BF95F9&text_color=F7F7F7&icon_color=A855F7&border_color=502B75"/>
   </a>
   <a href="https://github.com/EduardoNstm?tab=repositories">
-    <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=EduardoNstm&layout=compact&langs_count=8&hide_border=false&bg_color=100B19&title_color=BF95F9&text_color=F7F7F7&border_color=502B75"/>
+    <img width="48%" align="center" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=EduardoNstm&layout=compact&langs_count=8&card_width=470&hide_border=false&bg_color=100B19&title_color=BF95F9&text_color=F7F7F7&border_color=502B75"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/EduardoNstm"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-502B75?style=for-the-badge&logo=github&logoColor=F7F7F7"/></a>
+  <a href="https://github.com/EduardoNstm">
+    <img src="https://img.shields.io/badge/Follow%20on%20GitHub-502B75?style=for-the-badge&logo=github&logoColor=F7F7F7"/>
+  </a>
 </p>
 
 ---
