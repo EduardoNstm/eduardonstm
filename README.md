@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:100B19,45:241338,100:502B75&text=EDUARDO%20MONTE&fontColor=F7F7F7&fontSize=48&fontAlignY=36&desc=Software%20Engineering%20%E2%80%A2%20Data%20and%20Automation&descSize=18&descAlignY=56" alt="Eduardo Monte"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:100B19,45:241338,100:502B75&text=EDUARDO%20MONTE&fontColor=F7F7F7&fontSize=48&fontAlignY=36&desc=Software%20Engineering%20%E2%80%A2%20Backend%20and%20Enterprise%20Systems&descSize=18&descAlignY=56" alt="Eduardo Monte"/>
 
 <br/>
 
@@ -26,13 +26,14 @@ Interesso-me por soluções corporativas, automação e inteligência artificial
 name: Eduardo Nascimento do Monte
 location: Recife, Pernambuco, Brazil
 education: Software Engineering @ Jala University
-focus: Software Development, Data Analysis and Automation
+focus: Backend Development, Software Architecture
+interests: Enterprise Systems, Automation, SAP ABAP
 languages: Portuguese, English (B1)
 ```
 
 ---
 
-<h2 align="center">Projetos em Destaque</h2>
+<h2 align="center">Featured Projects</h2>
 
 <p align="center">
   <a href="https://github.com/EduardoNstm/Concrete-Solve-Language-">
@@ -88,7 +89,7 @@ languages: Portuguese, English (B1)
 
 ---
 
-<h2 align="center">Technology Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-241338?style=flat-square&logo=typescript&logoColor=BF95F9"/>
@@ -100,17 +101,23 @@ languages: Portuguese, English (B1)
   <img src="https://img.shields.io/badge/PostgreSQL-241338?style=flat-square&logo=postgresql&logoColor=BF95F9"/>
 </p>
 
-**Development:** TypeScript, JavaScript, Python, Java, C#, Ruby, NestJS, Express, Spring Boot, Django, .NET e Ruby on Rails.
+**Languages:** TypeScript, JavaScript, Python, Java, C#, Ruby e SQL.
+
+**Backend:** NestJS, Express, Spring Boot, Django, .NET e Ruby on Rails.
+
+**Frontend:** Angular, React e Next.js.
 
 **Data & AI:** Pandas, NumPy, Matplotlib, Jupyter, PyTorch, Machine Learning e Deep Learning.
 
-**Databases:** PostgreSQL, MySQL, MongoDB, Oracle Database, Redis e Apache Kafka.
+**Databases:** PostgreSQL, MySQL, MongoDB, Oracle Database e Redis.
 
-**Infrastructure:** Docker, GitLab CI/CD, Linux Server, Apache, AWS, Azure e Google Cloud.
+**Messaging:** Apache Kafka.
+
+**Infrastructure & Cloud:** Docker, GitLab CI/CD, Linux Server, Apache, AWS, Azure e Google Cloud.
 
 ---
 
-<h2 align="center">Experiência Acadêmica</h2>
+<h2 align="center">Education</h2>
 
 <img align="left" width="64px" alt="Jala University" src="https://pbs.twimg.com/profile_images/1534165854975315969/Qhun8sEy.png"/>
 
@@ -135,7 +142,7 @@ languages: Portuguese, English (B1)
 
 ---
 
-<h2 align="center">Experiência Profissional</h2>
+<h2 align="center">Professional Experience</h2>
 
 <img align="left" width="64px" alt="Instituto Dracma do Brasil" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw53d95Rj92rXWfTh5kytVVRwZQfYM26oAwQVcLU_tWkXQ-VP2GaaKQqQ&s=10"/>
 
